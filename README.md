@@ -21,6 +21,10 @@ From Guangzhou to Bangalore and Pondicherry, my experiences have shaped a multid
 
 I am drawn to the possibilities that emerge at the intersection of seemingly disparate disciplines, transforming complex ideas into meaningful products, experiences and commercial opportunities.
 
+
+<img width="724" height="245" alt="Animated Cyberpunk Woman at CRT Computer" src="https://github.com/user-attachments/assets/10523240-cd63-4382-a59d-1ede91288542" />
+
+
 ---
 
 <img src="./innovation.png" width="100%" alt="The Innovation — AI Community Intelligence and Yuetara">
@@ -65,7 +69,8 @@ An exploration of Vedic astrology and Chinese BaZi through contemporary technolo
 My intellectual interests extend across artificial intelligence, international business, Eastern philosophy, metaphysics and ancient systems of knowledge.
 
 <div align="center">
-
+ 
+  
 **C U R I O S I T Y &nbsp; W I T H O U T &nbsp; B O R D E R S**
 
 [Website](https://niyantasharma.com) · [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
