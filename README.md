@@ -1,35 +1,31 @@
 
 <div align="center">
 
-# N I Y A N T A  S H A R M A
+<img src="./masthead.png" width="100%" alt="Niyanta Sharma — Brand Strategist, International Business Operator, AI Product Developer and Mystic">
 
-**BRAND STRATEGIST · INTERNATIONAL BUSINESS OPERATOR**
-
-**AI PRODUCT DEVELOPER · MYSTIC**
-
-*An intersection of commerce, intelligence, culture and consciousness.*
-
-[Website](https://niyantasharma.com) · [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
+[Personal Website](https://niyantasharma.com) &nbsp; ◆ &nbsp; [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
 
 </div>
 
 ---
 
-### 01 / THE IDENTITY
+## 01 / THE IDENTITY
+
+**Niyanta Sharma**
+
+Brand Strategist · International Business Operator · AI Product Developer · Mystic
 
 My professional journey traverses international commerce, enterprise technology, entrepreneurship, brand architecture and artificial intelligence.
 
 From Guangzhou to Bangalore and Pondicherry, my experiences have shaped a multidisciplinary perspective on business, human behaviour and innovation.
 
-I am particularly interested in transforming complex ideas into meaningful products, experiences and commercial opportunities.
+I am drawn to the possibilities that emerge at the intersection of seemingly disparate disciplines, transforming complex ideas into meaningful products, experiences and commercial opportunities.
 
 ---
 
-### 02 / THE INNOVATION
+<img src="./innovation.png" width="100%" alt="The Innovation — AI Community Intelligence and Yuetara">
 
-#### AI Community Intelligence
-
-**Artificial Intelligence · Product Strategy · Community Intelligence**
+### AI Community Intelligence
 
 An independent AI product prototype designed to transform fragmented community conversations into actionable business and product intelligence.
 
@@ -41,11 +37,9 @@ An independent AI product prototype designed to transform fragmented community c
 
 **Status:** MVP developed
 
-#### Yuetara
+### Yuetara
 
-**Vedic Astrology · Chinese BaZi · Ancient Wisdom**
-
-An exploration of ancient astrological systems through contemporary technology and thoughtful digital experiences.
+An exploration of Vedic astrology and Chinese BaZi through contemporary technology, ancient wisdom and thoughtfully designed digital experiences.
 
 *As above, so within.*
 
@@ -53,28 +47,29 @@ An exploration of ancient astrological systems through contemporary technology a
 
 ---
 
-### 03 / THE JOURNEY
+## 03 / THE JOURNEY
 
-| Discipline | Experience |
+| Discipline | Professional Experience |
 | :--- | :--- |
-| International Commerce | Merchandising and supplier relationships in China |
+| International Commerce | Merchandising and supplier relationships in Guangzhou, China |
 | Enterprise Technology | Oracle |
+| Customer Experience | Cult.fit |
 | Entrepreneurship | Founder, Café Eniteo |
 | Commercial Leadership | Director, Brand & Operations, Mel Whisks |
-| Artificial Intelligence | Independent product development |
+| Artificial Intelligence | Independent AI product development |
 
 ---
 
-### 04 / THE PHILOSOPHY
+<img src="./philosophy.png" width="100%" alt="The Philosophy — Curiosity Without Borders">
 
-I believe meaningful innovation emerges from intellectual curiosity, cross-cultural understanding and the willingness to explore beyond conventional disciplines.
-
-My interests extend across artificial intelligence, business strategy, Eastern philosophy, metaphysics and ancient systems of knowledge.
+My intellectual interests extend across artificial intelligence, international business, Eastern philosophy, metaphysics and ancient systems of knowledge.
 
 <div align="center">
 
-*Curiosity without borders.*
+**C U R I O S I T Y &nbsp; W I T H O U T &nbsp; B O R D E R S**
 
-**NIYANTA SHARMA**
+[Website](https://niyantasharma.com) · [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
+
+© 2026 Niyanta Sharma
 
 </div>
