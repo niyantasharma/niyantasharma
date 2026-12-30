@@ -3,7 +3,7 @@
 
 <img src="./masthead.png" width="100%" alt="Niyanta Sharma — Brand Strategist, International Business Operator, AI Product Developer and Mystic">
 
-[Personal Website](https://niyantasharma.com) &nbsp; ◆ &nbsp; [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
+[Personal Website](https://niyantasharma.com) &nbsp; ◆ &nbsp; [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/) &nbsp; ◆ &nbsp; [Instagram (@niyanta.s)](https://www.instagram.com/niyanta.s/)
 
 </div>
 
@@ -47,7 +47,9 @@ An exploration of Vedic astrology and Chinese BaZi through contemporary technolo
 
 *As above, so within.*
 
-**Status:** In development
+**Status:** Public preview live · Paid launch in preparation
+
+[Visit Yuetara](https://yuetara.niyantasharma.com)
 
 ---
 
@@ -73,7 +75,7 @@ My intellectual interests extend across artificial intelligence, international b
   
 **C U R I O S I T Y &nbsp; W I T H O U T &nbsp; B O R D E R S**
 
-[Website](https://niyantasharma.com) · [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
+[Website](https://niyantasharma.com) · [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/) · [Niyanta Sharma on Instagram (@niyanta.s)](https://www.instagram.com/niyanta.s/)
 
 © 2026 Niyanta Sharma
 
